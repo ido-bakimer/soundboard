@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "@angular/cdk": "^21.0.0",
+    "idb-keyval": "^6.2.2",
+    "rxjs": "^7.8.2",
+    "socket.io-client": "^4.8.1",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.6.2"
+  }
+}
